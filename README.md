@@ -6,6 +6,9 @@
 | **Cost** | free |
 | **You need** | Your Ubuntu environment (WSL or OrbStack machine) with sudo and Python 3 |
 
+> [!TIP]
+> **Read this the day before:** [`before.pdf`](before.pdf) is one page with the problem, the steps, the key ideas and the traps of this lab. It takes five minutes.
+
 ## How this lab works
 
 1. **Fork** this repository to your own GitHub account (button at the top right).
@@ -28,7 +31,7 @@
 
 ## 🎬 The situation
 
-<p align="center"><img src="assets/gifs/situation.gif?v=acfa2ad7" width="300" alt="One probe per ticket stops at a different layer: DNS, port, proxy timeout, or a service bound only to localhost"></p>
+<p align="center"><img src="assets/gifs/situation.gif?v=13bf84bb" width="300" alt="One probe per ticket stops at a different layer: DNS, port, proxy timeout, or a service bound only to localhost"></p>
 
 It is exam week, and the campus cafe runs on Clippy links. At 09:40, four people report problems in the support chat:
 
